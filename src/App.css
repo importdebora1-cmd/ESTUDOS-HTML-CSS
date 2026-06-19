@@ -1,0 +1,42 @@
+p{
+    font-size: 20px;
+    color: blue;    
+    display: flex;
+    justify-content: center;
+    border: 1px solid black;
+    padding: 10px;
+    margin: 10px;
+
+}
+
+.maior{
+
+    font-size: 30px;
+    margin: 10px;
+
+
+}
+
+button{
+    color: white;
+    background-color: rgba(54, 7, 175, 0.76);
+    width: 100px;
+    display: flex;
+    margin: 10px auto;
+    justify-content: center;
+}
+
+nav{
+    background-color: rgb(155, 28, 28);
+    color: white;
+    padding: 20px;
+
+    ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+}
